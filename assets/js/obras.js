@@ -171,5 +171,7 @@ window.OBRAS = [
   { id: "172", titulo: "", texto: "", thumb: "images/thumbs/172.jpg", imagen: "images/fulls/172.jpg" },
   { id: "173", titulo: "", texto: "", thumb: "images/thumbs/173.jpg", imagen: "images/fulls/173.jpg" },
   { id: "174", titulo: "", texto: "", thumb: "images/thumbs/174.jpg", imagen: "images/fulls/174.jpg" },
-  { id: "175", titulo: "", texto: "", thumb: "images/thumbs/175.jpg", imagen: "images/fulls/175.jpg" }
+  { id: "175", titulo: "", texto: "", thumb: "images/thumbs/175.jpg", imagen: "images/fulls/175.jpg" },
+  { id: "176", titulo: "", texto: "", thumb: "images/thumbs/176.jpg", imagen: "images/fulls/176.jpg" },
+  { id: "177", titulo: "", texto: "", thumb: "images/thumbs/177.jpg", imagen: "images/fulls/177.jpg" }
 ];
